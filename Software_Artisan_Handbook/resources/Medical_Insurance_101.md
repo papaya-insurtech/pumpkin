@@ -1,5 +1,9 @@
 # MEDICAL INSURANCE 101: DOMAIN KNOWLEDGE
 
+> **EN:** The six sections of this document are now covered, in more depth and in English and Vietnamese, by the **Medical Insurance Handbook** on Oasis: <https://oasis.papaya.asia/docs/sets/medical-insurance-academy> (Papaya sign-in required). This document stays as it is.
+>
+> **VI:** Sáu phần của tài liệu này nay đã có trong **Cẩm nang Bảo hiểm Sức khỏe** trên Oasis, chi tiết hơn và bằng cả tiếng Anh lẫn tiếng Việt: <https://oasis.papaya.asia/docs/sets/medical-insurance-academy> (cần đăng nhập tài khoản Papaya). Tài liệu này được giữ nguyên.
+
 ## 1\. Tổng quan các thực thể (Key Entities)
 
 Trong một hệ thống bảo hiểm, việc xác định đúng vai trò của từng người là quan trọng nhất để xây dựng mô hình dữ liệu.
